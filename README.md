@@ -1,4 +1,3 @@
-- 👋 Hi, I’m @Seag011 Alexeyev Pavel Anatolievich
-- 👀 I’m interested in machine learning and hi performance applications
+- 👋 Hi, I’m @Seag011
 - 📫 How to reach me: 
-  - email: pavlik3312@gmail.com, pavelA@tsput.ru
+  - email: p+github@gmail.com
